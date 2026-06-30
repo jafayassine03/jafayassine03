@@ -1,4 +1,4 @@
-Hi, I’m Yassine,👋
+Hi, I’m Yassine Jafa,👋
 
 I’m a Computer Science student diving into Cybersecurity while exploring programming with C and Python. I love learning by doing — if an idea pops into my head, I turn it into a small project and refine it step by step.
 
